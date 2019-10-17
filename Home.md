@@ -1,5 +1,6 @@
 Welcome to the IOS_SPEECH_RECOGNITION!
 
+1st DRAFT --------------
 
 First we need to import the framework  Speech
 
